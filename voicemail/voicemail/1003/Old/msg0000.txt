@@ -1,0 +1,17 @@
+;
+; Message Information file
+;
+[message]
+origmailbox=1003
+context=interno
+exten=1003
+rdnis=unknown
+priority=3
+callerchan=PJSIP/1002-00000017
+callerid=1002
+origdate=Sun Nov  9 04:48:28 PM UTC 2025
+origtime=1762728508
+category=
+msg_id=1762728508-00000002
+flag=
+duration=7

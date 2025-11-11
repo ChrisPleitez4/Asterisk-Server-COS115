@@ -1,0 +1,13 @@
+services:
+  asterisk:
+    image: andrius/asterisk:latest
+    container_name: asterisk_server
+    network_mode: "host"
+    volumes:
+      - ./asterisk_conf:/etc/asterisk
+      - ./recordings:/var/spool/asterisk/monitor
+      - ./asterisk_data/sounds:/var/lib/asterisk/sounds  
+      - ./voicemail:/var/spool/asterisk/voicemail  
+      - ./asterisk_logs:/var/log/asterisk	
+      - /etc/localtime:/etc/localtime:ro   # <--- sincroniza hora con host
+    tty: true

@@ -1,0 +1,17 @@
+;
+; Message Information file
+;
+[message]
+origmailbox=2002
+context=ventas
+exten=2002
+rdnis=unknown
+priority=3
+callerchan=PJSIP/2001-0000000e
+callerid=2001
+origdate=Mon Nov 10 06:24:55 AM UTC 2025
+origtime=1762777495
+category=
+msg_id=1762777495-00000000
+flag=
+duration=7

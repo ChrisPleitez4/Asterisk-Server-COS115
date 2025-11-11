@@ -1,0 +1,938 @@
+[Nov  8 15:51:36] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 16:10:57] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 16:16:44] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 16:16:44] NOTICE[1] loader.c: 339 modules will be loaded.
+[Nov  8 16:16:44] WARNING[1] res_odbc.c: Unable to load config file res_odbc.conf
+[Nov  8 16:16:44] ERROR[1] res_config_ldap.c: Cannot load configuration file: res_ldap.conf
+[Nov  8 16:16:44] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Nov  8 16:16:44] WARNING[1] res_config_pgsql.c: Unable to load config res_pgsql.conf
+[Nov  8 16:16:44] ERROR[1] res_config_sqlite3.c: Missing config file 'res_config_sqlite3.conf'
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'statsd.conf'
+[Nov  8 16:16:44] NOTICE[1] res_statsd.c: Could not load statsd config; using defaults
+[Nov  8 16:16:44] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_max_requests default
+[Nov  8 16:16:44] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_[state]_devstate defaults
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'cdr.conf'
+[Nov  8 16:16:44] NOTICE[1] cdr.c: Failed to process CDR configuration; using defaults
+[Nov  8 16:16:44] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'cel.conf'
+[Nov  8 16:16:44] NOTICE[1] cel.c: Failed to process CEL configuration; using defaults
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'features.conf'
+[Nov  8 16:16:44] NOTICE[1] features_config.c: Could not load features config; using defaults
+[Nov  8 16:16:44] WARNING[1] indications.c: Can't find indications config file indications.conf.
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'acl.conf'
+[Nov  8 16:16:44] NOTICE[1] manager.c: Unable to open AMI configuration manager.conf, or configuration is invalid.
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'udptl.conf'
+[Nov  8 16:16:44] NOTICE[1] udptl.c: Could not load udptl config; using defaults
+[Nov  8 16:16:44] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  8 16:16:44] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  8 16:16:44] ERROR[1] res_sorcery_config.c: Unable to load config file 'pjproject.conf'
+[Nov  8 16:16:44] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:16:44] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:16:44] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:16:44] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:16:44] ERROR[1] res_phoneprov.c: Unable to load config phoneprov.conf
+[Nov  8 16:16:44] ERROR[1] res_phoneprov.c: Unable to load provisioning profiles.
+[Nov  8 16:16:44] WARNING[1] res_stun_monitor.c: Unable to load config res_stun_monitor.conf
+[Nov  8 16:16:44] NOTICE[1] res_smdi.c: Unable to load config smdi.conf: SMDI disabled
+[Nov  8 16:16:44] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Nov  8 16:16:44] ERROR[1] res_sorcery_config.c: Unable to load config file 'aeap.conf'
+[Nov  8 16:16:44] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Nov  8 16:16:44] ERROR[1] res_sorcery_config.c: Unable to load config file 'websocket_client.conf'
+[Nov  8 16:16:44] ERROR[1] chan_iax2.c: Unable to load config iax.conf
+[Nov  8 16:16:44] NOTICE[1] chan_console.c: Unable to open configuration file console.conf!
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'hep.conf'
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'pjsip_notify.conf'
+[Nov  8 16:16:44] NOTICE[1] res_fax.c: Configuration file 'res_fax.conf' not found, using default options.
+[Nov  8 16:16:44] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 16:16:44] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 16:16:44] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 16:16:44] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'agents.conf'
+[Nov  8 16:16:44] ERROR[1] app_agent_pool.c: Unable to load config. Not loading module.
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'confbridge.conf'
+[Nov  8 16:16:44] ERROR[1] app_confbridge.c: Unable to load config. Not loading module.
+[Nov  8 16:16:44] ERROR[1] res_calendar.c: Unable to load config calendar.conf
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'res_parking.conf'
+[Nov  8 16:16:44] WARNING[1] cdr_csv.c: unable to load config: cdr.conf
+[Nov  8 16:16:44] WARNING[1] cdr_manager.c: Failed to load configuration file. Module not activated.
+[Nov  8 16:16:44] WARNING[1] cel_pgsql.c: Unable to load config for PostgreSQL CEL's: cel_pgsql.conf
+[Nov  8 16:16:44] ERROR[1] cel_custom.c: Unable to load cel_custom.conf. Not logging CEL to custom CSVs.
+[Nov  8 16:16:44] WARNING[1] cel_manager.c: Failed to load configuration file. CEL manager Module not activated.
+[Nov  8 16:16:44] WARNING[1] cel_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  8 16:16:44] WARNING[1] cdr_pgsql.c: Unable to load config for PostgreSQL CDR's: cdr_pgsql.conf
+[Nov  8 16:16:44] WARNING[1] cdr_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'res_http_media_cache.conf'
+[Nov  8 16:16:44] NOTICE[1] res_http_media_cache.c: Could not load res_http_media_cache config; using defaults
+[Nov  8 16:16:44] WARNING[1] app_followme.c: No follow me config file (followme.conf), so no follow me
+[Nov  8 16:16:44] WARNING[1] app_minivm.c: Failed to load configuration file. Module activated with default settings.
+[Nov  8 16:16:44] ERROR[1] pbx_dundi.c: Unable to load config dundi.conf
+[Nov  8 16:16:44] ERROR[1] res_clialiases.c: res_clialiases configuration file 'cli_aliases.conf' not found
+[Nov  8 16:16:44] ERROR[1] config_options.c: Unable to load config file 'prometheus.conf'
+[Nov  8 16:16:44] ERROR[1] app_amd.c: Configuration file amd.conf missing.
+[Nov  8 16:16:44] ERROR[1] chan_unistim.c: Unable to load config unistim.conf
+[Nov  8 16:16:44] NOTICE[1] pbx_ael.c: File /etc/asterisk/extensions.ael not found; AEL declining load
+[Nov  8 16:16:44] NOTICE[1] app_queue.c: No queuerules.conf file found, queues will not follow penalty rules
+[Nov  8 16:16:44] NOTICE[1] app_queue.c: No call queueing config file (queues.conf), so no call queues
+[Nov  8 16:16:44] WARNING[1] loader.c: Some non-required modules failed to load.
+[Nov  8 16:16:44] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Nov  8 16:16:44] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Nov  8 16:16:44] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Nov  8 16:16:44] ERROR[1] loader.c: Error loading module 'format_ogg_vorbis.so': libvorbisenc.so.2: cannot open shared object file: No such file or directory
+[Nov  8 16:16:44] ERROR[1] loader.c: res_odbc declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: Declined modules which depend on res_odbc: res_config_odbc, cel_odbc, cdr_adaptive_odbc, cdr_odbc, func_odbc
+[Nov  8 16:16:44] ERROR[1] loader.c: res_config_pgsql declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: res_phoneprov declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: Declined modules which depend on res_phoneprov: res_pjsip_phoneprov_provider
+[Nov  8 16:16:44] ERROR[1] loader.c: res_stun_monitor declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: chan_iax2 declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: chan_console declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: res_hep declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: Declined modules which depend on res_hep: res_hep_rtcp, res_hep_pjsip
+[Nov  8 16:16:44] ERROR[1] loader.c: res_pjsip_notify declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: app_agent_pool declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: app_confbridge declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: Declined modules which depend on app_confbridge: app_page
+[Nov  8 16:16:44] ERROR[1] loader.c: res_calendar declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: res_parking declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: cdr_csv declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: cdr_manager declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: cel_pgsql declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: cel_manager declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: app_followme declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: pbx_dundi declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: res_prometheus declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: app_amd declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: app_alarmreceiver declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: chan_unistim declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: pbx_ael declined to load.
+[Nov  8 16:16:44] ERROR[1] loader.c: app_queue declined to load.
+[Nov  8 16:16:59] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 16:17:01] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 16:32:51] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 16:32:51] NOTICE[1] loader.c: 339 modules will be loaded.
+[Nov  8 16:32:51] WARNING[1] res_odbc.c: Unable to load config file res_odbc.conf
+[Nov  8 16:32:51] ERROR[1] res_config_ldap.c: Cannot load configuration file: res_ldap.conf
+[Nov  8 16:32:51] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Nov  8 16:32:51] WARNING[1] res_config_pgsql.c: Unable to load config res_pgsql.conf
+[Nov  8 16:32:51] ERROR[1] res_config_sqlite3.c: Missing config file 'res_config_sqlite3.conf'
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'statsd.conf'
+[Nov  8 16:32:51] NOTICE[1] res_statsd.c: Could not load statsd config; using defaults
+[Nov  8 16:32:51] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_max_requests default
+[Nov  8 16:32:51] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_[state]_devstate defaults
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'cdr.conf'
+[Nov  8 16:32:51] NOTICE[1] cdr.c: Failed to process CDR configuration; using defaults
+[Nov  8 16:32:51] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'cel.conf'
+[Nov  8 16:32:51] NOTICE[1] cel.c: Failed to process CEL configuration; using defaults
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'features.conf'
+[Nov  8 16:32:51] NOTICE[1] features_config.c: Could not load features config; using defaults
+[Nov  8 16:32:51] WARNING[1] indications.c: Can't find indications config file indications.conf.
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'acl.conf'
+[Nov  8 16:32:51] NOTICE[1] manager.c: Unable to open AMI configuration manager.conf, or configuration is invalid.
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'udptl.conf'
+[Nov  8 16:32:51] NOTICE[1] udptl.c: Could not load udptl config; using defaults
+[Nov  8 16:32:51] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  8 16:32:51] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  8 16:32:51] ERROR[1] res_sorcery_config.c: Unable to load config file 'pjproject.conf'
+[Nov  8 16:32:51] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:32:51] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:32:51] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:32:51] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:32:51] ERROR[1] res_phoneprov.c: Unable to load config phoneprov.conf
+[Nov  8 16:32:51] ERROR[1] res_phoneprov.c: Unable to load provisioning profiles.
+[Nov  8 16:32:51] WARNING[1] res_stun_monitor.c: Unable to load config res_stun_monitor.conf
+[Nov  8 16:32:51] NOTICE[1] res_smdi.c: Unable to load config smdi.conf: SMDI disabled
+[Nov  8 16:32:51] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Nov  8 16:32:51] ERROR[1] res_sorcery_config.c: Unable to load config file 'aeap.conf'
+[Nov  8 16:32:51] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Nov  8 16:32:51] ERROR[1] res_sorcery_config.c: Unable to load config file 'websocket_client.conf'
+[Nov  8 16:32:51] ERROR[1] chan_iax2.c: Unable to load config iax.conf
+[Nov  8 16:32:51] NOTICE[1] chan_console.c: Unable to open configuration file console.conf!
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'hep.conf'
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'pjsip_notify.conf'
+[Nov  8 16:32:51] NOTICE[1] res_fax.c: Configuration file 'res_fax.conf' not found, using default options.
+[Nov  8 16:32:51] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 16:32:51] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 16:32:51] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 16:32:51] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'agents.conf'
+[Nov  8 16:32:51] ERROR[1] app_agent_pool.c: Unable to load config. Not loading module.
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'confbridge.conf'
+[Nov  8 16:32:51] ERROR[1] app_confbridge.c: Unable to load config. Not loading module.
+[Nov  8 16:32:51] ERROR[1] res_calendar.c: Unable to load config calendar.conf
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'res_parking.conf'
+[Nov  8 16:32:51] WARNING[1] cdr_csv.c: unable to load config: cdr.conf
+[Nov  8 16:32:51] WARNING[1] cdr_manager.c: Failed to load configuration file. Module not activated.
+[Nov  8 16:32:51] WARNING[1] cel_pgsql.c: Unable to load config for PostgreSQL CEL's: cel_pgsql.conf
+[Nov  8 16:32:51] ERROR[1] cel_custom.c: Unable to load cel_custom.conf. Not logging CEL to custom CSVs.
+[Nov  8 16:32:51] WARNING[1] cel_manager.c: Failed to load configuration file. CEL manager Module not activated.
+[Nov  8 16:32:51] WARNING[1] cel_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  8 16:32:51] WARNING[1] cdr_pgsql.c: Unable to load config for PostgreSQL CDR's: cdr_pgsql.conf
+[Nov  8 16:32:51] WARNING[1] cdr_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  8 16:32:51] ERROR[1] config_options.c: Unable to load config file 'res_http_media_cache.conf'
+[Nov  8 16:32:51] NOTICE[1] res_http_media_cache.c: Could not load res_http_media_cache config; using defaults
+[Nov  8 16:32:51] WARNING[1] app_followme.c: No follow me config file (followme.conf), so no follow me
+[Nov  8 16:32:51] WARNING[1] app_minivm.c: Failed to load configuration file. Module activated with default settings.
+[Nov  8 16:32:52] ERROR[1] pbx_dundi.c: Unable to load config dundi.conf
+[Nov  8 16:32:52] ERROR[1] res_clialiases.c: res_clialiases configuration file 'cli_aliases.conf' not found
+[Nov  8 16:32:52] ERROR[1] config_options.c: Unable to load config file 'prometheus.conf'
+[Nov  8 16:32:52] ERROR[1] app_amd.c: Configuration file amd.conf missing.
+[Nov  8 16:32:52] ERROR[1] chan_unistim.c: Unable to load config unistim.conf
+[Nov  8 16:32:52] NOTICE[1] pbx_ael.c: File /etc/asterisk/extensions.ael not found; AEL declining load
+[Nov  8 16:32:52] NOTICE[1] app_queue.c: No queuerules.conf file found, queues will not follow penalty rules
+[Nov  8 16:32:52] NOTICE[1] app_queue.c: No call queueing config file (queues.conf), so no call queues
+[Nov  8 16:32:52] WARNING[1] loader.c: Some non-required modules failed to load.
+[Nov  8 16:32:52] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Nov  8 16:32:52] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Nov  8 16:32:52] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Nov  8 16:32:52] ERROR[1] loader.c: Error loading module 'format_ogg_vorbis.so': libvorbisenc.so.2: cannot open shared object file: No such file or directory
+[Nov  8 16:32:52] ERROR[1] loader.c: res_odbc declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: Declined modules which depend on res_odbc: res_config_odbc, cel_odbc, cdr_adaptive_odbc, cdr_odbc, func_odbc
+[Nov  8 16:32:52] ERROR[1] loader.c: res_config_pgsql declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: res_phoneprov declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: Declined modules which depend on res_phoneprov: res_pjsip_phoneprov_provider
+[Nov  8 16:32:52] ERROR[1] loader.c: res_stun_monitor declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: chan_iax2 declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: chan_console declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: res_hep declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: Declined modules which depend on res_hep: res_hep_rtcp, res_hep_pjsip
+[Nov  8 16:32:52] ERROR[1] loader.c: res_pjsip_notify declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: app_agent_pool declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: app_confbridge declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: Declined modules which depend on app_confbridge: app_page
+[Nov  8 16:32:52] ERROR[1] loader.c: res_calendar declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: res_parking declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: cdr_csv declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: cdr_manager declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: cel_pgsql declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: cel_manager declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: app_followme declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: pbx_dundi declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: res_prometheus declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: app_amd declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: app_alarmreceiver declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: chan_unistim declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: pbx_ael declined to load.
+[Nov  8 16:32:52] ERROR[1] loader.c: app_queue declined to load.
+[Nov  8 17:51:34] WARNING[5878][C-00000001] app.c: Missing closing parenthesis for argument 'l' in string 'PJSIP/1003,20'
+[Nov  8 17:51:58] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 17:52:01] WARNING[5924][C-00000002] app.c: Missing closing parenthesis for argument 'l' in string 'PJSIP/1003,20'
+[Nov  8 18:00:33] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 18:00:33] NOTICE[1] loader.c: 339 modules will be loaded.
+[Nov  8 18:00:33] WARNING[1] res_odbc.c: Unable to load config file res_odbc.conf
+[Nov  8 18:00:33] ERROR[1] res_config_ldap.c: Cannot load configuration file: res_ldap.conf
+[Nov  8 18:00:33] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Nov  8 18:00:33] WARNING[1] res_config_pgsql.c: Unable to load config res_pgsql.conf
+[Nov  8 18:00:33] ERROR[1] res_config_sqlite3.c: Missing config file 'res_config_sqlite3.conf'
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'statsd.conf'
+[Nov  8 18:00:33] NOTICE[1] res_statsd.c: Could not load statsd config; using defaults
+[Nov  8 18:00:33] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_max_requests default
+[Nov  8 18:00:33] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_[state]_devstate defaults
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'cdr.conf'
+[Nov  8 18:00:33] NOTICE[1] cdr.c: Failed to process CDR configuration; using defaults
+[Nov  8 18:00:33] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'cel.conf'
+[Nov  8 18:00:33] NOTICE[1] cel.c: Failed to process CEL configuration; using defaults
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'features.conf'
+[Nov  8 18:00:33] NOTICE[1] features_config.c: Could not load features config; using defaults
+[Nov  8 18:00:33] WARNING[1] indications.c: Can't find indications config file indications.conf.
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'acl.conf'
+[Nov  8 18:00:33] NOTICE[1] manager.c: Unable to open AMI configuration manager.conf, or configuration is invalid.
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'udptl.conf'
+[Nov  8 18:00:33] NOTICE[1] udptl.c: Could not load udptl config; using defaults
+[Nov  8 18:00:33] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  8 18:00:33] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  8 18:00:33] ERROR[1] res_sorcery_config.c: Unable to load config file 'pjproject.conf'
+[Nov  8 18:00:33] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:00:33] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:00:33] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:00:33] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:00:33] ERROR[1] res_phoneprov.c: Unable to load config phoneprov.conf
+[Nov  8 18:00:33] ERROR[1] res_phoneprov.c: Unable to load provisioning profiles.
+[Nov  8 18:00:33] WARNING[1] res_stun_monitor.c: Unable to load config res_stun_monitor.conf
+[Nov  8 18:00:33] NOTICE[1] res_smdi.c: Unable to load config smdi.conf: SMDI disabled
+[Nov  8 18:00:33] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Nov  8 18:00:33] ERROR[1] res_sorcery_config.c: Unable to load config file 'aeap.conf'
+[Nov  8 18:00:33] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Nov  8 18:00:33] ERROR[1] res_sorcery_config.c: Unable to load config file 'websocket_client.conf'
+[Nov  8 18:00:33] ERROR[1] chan_iax2.c: Unable to load config iax.conf
+[Nov  8 18:00:33] NOTICE[1] chan_console.c: Unable to open configuration file console.conf!
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'hep.conf'
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'pjsip_notify.conf'
+[Nov  8 18:00:33] NOTICE[1] res_fax.c: Configuration file 'res_fax.conf' not found, using default options.
+[Nov  8 18:00:33] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 18:00:33] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 18:00:33] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 18:00:33] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'agents.conf'
+[Nov  8 18:00:33] ERROR[1] app_agent_pool.c: Unable to load config. Not loading module.
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'confbridge.conf'
+[Nov  8 18:00:33] ERROR[1] app_confbridge.c: Unable to load config. Not loading module.
+[Nov  8 18:00:33] ERROR[1] res_calendar.c: Unable to load config calendar.conf
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'res_parking.conf'
+[Nov  8 18:00:33] WARNING[1] cdr_csv.c: unable to load config: cdr.conf
+[Nov  8 18:00:33] WARNING[1] cdr_manager.c: Failed to load configuration file. Module not activated.
+[Nov  8 18:00:33] WARNING[1] cel_pgsql.c: Unable to load config for PostgreSQL CEL's: cel_pgsql.conf
+[Nov  8 18:00:33] ERROR[1] cel_custom.c: Unable to load cel_custom.conf. Not logging CEL to custom CSVs.
+[Nov  8 18:00:33] WARNING[1] cel_manager.c: Failed to load configuration file. CEL manager Module not activated.
+[Nov  8 18:00:33] WARNING[1] cel_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  8 18:00:33] WARNING[1] cdr_pgsql.c: Unable to load config for PostgreSQL CDR's: cdr_pgsql.conf
+[Nov  8 18:00:33] WARNING[1] cdr_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'res_http_media_cache.conf'
+[Nov  8 18:00:33] NOTICE[1] res_http_media_cache.c: Could not load res_http_media_cache config; using defaults
+[Nov  8 18:00:33] WARNING[1] app_followme.c: No follow me config file (followme.conf), so no follow me
+[Nov  8 18:00:33] WARNING[1] app_minivm.c: Failed to load configuration file. Module activated with default settings.
+[Nov  8 18:00:33] ERROR[1] pbx_dundi.c: Unable to load config dundi.conf
+[Nov  8 18:00:33] ERROR[1] res_clialiases.c: res_clialiases configuration file 'cli_aliases.conf' not found
+[Nov  8 18:00:33] ERROR[1] config_options.c: Unable to load config file 'prometheus.conf'
+[Nov  8 18:00:33] ERROR[1] app_amd.c: Configuration file amd.conf missing.
+[Nov  8 18:00:33] ERROR[1] chan_unistim.c: Unable to load config unistim.conf
+[Nov  8 18:00:33] NOTICE[1] pbx_ael.c: File /etc/asterisk/extensions.ael not found; AEL declining load
+[Nov  8 18:00:33] NOTICE[1] app_queue.c: No queuerules.conf file found, queues will not follow penalty rules
+[Nov  8 18:00:33] NOTICE[1] app_queue.c: No call queueing config file (queues.conf), so no call queues
+[Nov  8 18:00:33] WARNING[1] loader.c: Some non-required modules failed to load.
+[Nov  8 18:00:33] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Nov  8 18:00:33] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Nov  8 18:00:33] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Nov  8 18:00:33] ERROR[1] loader.c: Error loading module 'format_ogg_vorbis.so': libvorbisenc.so.2: cannot open shared object file: No such file or directory
+[Nov  8 18:00:33] ERROR[1] loader.c: res_odbc declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: Declined modules which depend on res_odbc: res_config_odbc, cel_odbc, cdr_adaptive_odbc, cdr_odbc, func_odbc
+[Nov  8 18:00:33] ERROR[1] loader.c: res_config_pgsql declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: res_phoneprov declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: Declined modules which depend on res_phoneprov: res_pjsip_phoneprov_provider
+[Nov  8 18:00:33] ERROR[1] loader.c: res_stun_monitor declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: chan_iax2 declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: chan_console declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: res_hep declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: Declined modules which depend on res_hep: res_hep_rtcp, res_hep_pjsip
+[Nov  8 18:00:33] ERROR[1] loader.c: res_pjsip_notify declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: app_agent_pool declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: app_confbridge declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: Declined modules which depend on app_confbridge: app_page
+[Nov  8 18:00:33] ERROR[1] loader.c: res_calendar declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: res_parking declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: cdr_csv declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: cdr_manager declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: cel_pgsql declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: cel_manager declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: app_followme declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: pbx_dundi declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: res_prometheus declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: app_amd declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: app_alarmreceiver declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: chan_unistim declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: pbx_ael declined to load.
+[Nov  8 18:00:33] ERROR[1] loader.c: app_queue declined to load.
+[Nov  8 18:02:01] WARNING[312][C-00000001] app.c: Unrecognized option: 'H'
+[Nov  8 18:02:01] WARNING[312][C-00000001] app.c: Unrecognized option: 'n'
+[Nov  8 18:02:01] WARNING[312][C-00000001] app.c: Missing closing parenthesis for argument 'p' in string ''
+[Nov  8 18:02:01] WARNING[312][C-00000001] app_voicemail.c:  Invalid option string 'Hangup('
+[Nov  8 18:02:09] WARNING[349][C-00000002] app.c: Unrecognized option: 'H'
+[Nov  8 18:02:09] WARNING[349][C-00000002] app.c: Unrecognized option: 'n'
+[Nov  8 18:02:09] WARNING[349][C-00000002] app.c: Missing closing parenthesis for argument 'p' in string ''
+[Nov  8 18:02:09] WARNING[349][C-00000002] app_voicemail.c:  Invalid option string 'Hangup('
+[Nov  8 18:02:47] WARNING[387][C-00000003] app.c: Unrecognized option: 'H'
+[Nov  8 18:02:47] WARNING[387][C-00000003] app.c: Unrecognized option: 'n'
+[Nov  8 18:02:47] WARNING[387][C-00000003] app.c: Missing closing parenthesis for argument 'p' in string ''
+[Nov  8 18:02:47] WARNING[387][C-00000003] app_voicemail.c:  Invalid option string 'Hangup('
+[Nov  8 18:03:01] WARNING[395][C-00000004] app.c: Unrecognized option: 'H'
+[Nov  8 18:03:01] WARNING[395][C-00000004] app.c: Unrecognized option: 'n'
+[Nov  8 18:03:01] WARNING[395][C-00000004] app.c: Missing closing parenthesis for argument 'p' in string ''
+[Nov  8 18:03:01] WARNING[395][C-00000004] app_voicemail.c:  Invalid option string 'Hangup('
+[Nov  8 18:04:54] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  8 18:04:54] NOTICE[1] loader.c: 339 modules will be loaded.
+[Nov  8 18:04:54] WARNING[1] res_odbc.c: Unable to load config file res_odbc.conf
+[Nov  8 18:04:54] ERROR[1] res_config_ldap.c: Cannot load configuration file: res_ldap.conf
+[Nov  8 18:04:54] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Nov  8 18:04:54] WARNING[1] res_config_pgsql.c: Unable to load config res_pgsql.conf
+[Nov  8 18:04:54] ERROR[1] res_config_sqlite3.c: Missing config file 'res_config_sqlite3.conf'
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'statsd.conf'
+[Nov  8 18:04:54] NOTICE[1] res_statsd.c: Could not load statsd config; using defaults
+[Nov  8 18:04:54] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_max_requests default
+[Nov  8 18:04:54] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_[state]_devstate defaults
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'cdr.conf'
+[Nov  8 18:04:54] NOTICE[1] cdr.c: Failed to process CDR configuration; using defaults
+[Nov  8 18:04:54] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'cel.conf'
+[Nov  8 18:04:54] NOTICE[1] cel.c: Failed to process CEL configuration; using defaults
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'features.conf'
+[Nov  8 18:04:54] NOTICE[1] features_config.c: Could not load features config; using defaults
+[Nov  8 18:04:54] WARNING[1] indications.c: Can't find indications config file indications.conf.
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'acl.conf'
+[Nov  8 18:04:54] NOTICE[1] manager.c: Unable to open AMI configuration manager.conf, or configuration is invalid.
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'udptl.conf'
+[Nov  8 18:04:54] NOTICE[1] udptl.c: Could not load udptl config; using defaults
+[Nov  8 18:04:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  8 18:04:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  8 18:04:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'pjproject.conf'
+[Nov  8 18:04:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:04:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:04:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:04:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:04:54] ERROR[1] res_phoneprov.c: Unable to load config phoneprov.conf
+[Nov  8 18:04:54] ERROR[1] res_phoneprov.c: Unable to load provisioning profiles.
+[Nov  8 18:04:54] WARNING[1] res_stun_monitor.c: Unable to load config res_stun_monitor.conf
+[Nov  8 18:04:54] NOTICE[1] res_smdi.c: Unable to load config smdi.conf: SMDI disabled
+[Nov  8 18:04:54] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Nov  8 18:04:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'aeap.conf'
+[Nov  8 18:04:54] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Nov  8 18:04:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'websocket_client.conf'
+[Nov  8 18:04:54] ERROR[1] chan_iax2.c: Unable to load config iax.conf
+[Nov  8 18:04:54] NOTICE[1] chan_console.c: Unable to open configuration file console.conf!
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'hep.conf'
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'pjsip_notify.conf'
+[Nov  8 18:04:54] NOTICE[1] res_fax.c: Configuration file 'res_fax.conf' not found, using default options.
+[Nov  8 18:04:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 18:04:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 18:04:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  8 18:04:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'agents.conf'
+[Nov  8 18:04:54] ERROR[1] app_agent_pool.c: Unable to load config. Not loading module.
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'confbridge.conf'
+[Nov  8 18:04:54] ERROR[1] app_confbridge.c: Unable to load config. Not loading module.
+[Nov  8 18:04:54] ERROR[1] res_calendar.c: Unable to load config calendar.conf
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'res_parking.conf'
+[Nov  8 18:04:54] WARNING[1] cdr_csv.c: unable to load config: cdr.conf
+[Nov  8 18:04:54] WARNING[1] cdr_manager.c: Failed to load configuration file. Module not activated.
+[Nov  8 18:04:54] WARNING[1] cel_pgsql.c: Unable to load config for PostgreSQL CEL's: cel_pgsql.conf
+[Nov  8 18:04:54] ERROR[1] cel_custom.c: Unable to load cel_custom.conf. Not logging CEL to custom CSVs.
+[Nov  8 18:04:54] WARNING[1] cel_manager.c: Failed to load configuration file. CEL manager Module not activated.
+[Nov  8 18:04:54] WARNING[1] cel_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  8 18:04:54] WARNING[1] cdr_pgsql.c: Unable to load config for PostgreSQL CDR's: cdr_pgsql.conf
+[Nov  8 18:04:54] WARNING[1] cdr_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'res_http_media_cache.conf'
+[Nov  8 18:04:54] NOTICE[1] res_http_media_cache.c: Could not load res_http_media_cache config; using defaults
+[Nov  8 18:04:54] WARNING[1] app_followme.c: No follow me config file (followme.conf), so no follow me
+[Nov  8 18:04:54] WARNING[1] app_minivm.c: Failed to load configuration file. Module activated with default settings.
+[Nov  8 18:04:54] ERROR[1] pbx_dundi.c: Unable to load config dundi.conf
+[Nov  8 18:04:54] ERROR[1] res_clialiases.c: res_clialiases configuration file 'cli_aliases.conf' not found
+[Nov  8 18:04:54] ERROR[1] config_options.c: Unable to load config file 'prometheus.conf'
+[Nov  8 18:04:54] ERROR[1] app_amd.c: Configuration file amd.conf missing.
+[Nov  8 18:04:54] ERROR[1] chan_unistim.c: Unable to load config unistim.conf
+[Nov  8 18:04:54] NOTICE[1] pbx_ael.c: File /etc/asterisk/extensions.ael not found; AEL declining load
+[Nov  8 18:04:54] NOTICE[1] app_queue.c: No queuerules.conf file found, queues will not follow penalty rules
+[Nov  8 18:04:54] NOTICE[1] app_queue.c: No call queueing config file (queues.conf), so no call queues
+[Nov  8 18:04:54] WARNING[1] loader.c: Some non-required modules failed to load.
+[Nov  8 18:04:54] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Nov  8 18:04:54] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Nov  8 18:04:54] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Nov  8 18:04:54] ERROR[1] loader.c: Error loading module 'format_ogg_vorbis.so': libvorbisenc.so.2: cannot open shared object file: No such file or directory
+[Nov  8 18:04:54] ERROR[1] loader.c: res_odbc declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: Declined modules which depend on res_odbc: res_config_odbc, cel_odbc, cdr_adaptive_odbc, cdr_odbc, func_odbc
+[Nov  8 18:04:54] ERROR[1] loader.c: res_config_pgsql declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: res_phoneprov declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: Declined modules which depend on res_phoneprov: res_pjsip_phoneprov_provider
+[Nov  8 18:04:54] ERROR[1] loader.c: res_stun_monitor declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: chan_iax2 declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: chan_console declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: res_hep declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: Declined modules which depend on res_hep: res_hep_rtcp, res_hep_pjsip
+[Nov  8 18:04:54] ERROR[1] loader.c: res_pjsip_notify declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: app_agent_pool declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: app_confbridge declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: Declined modules which depend on app_confbridge: app_page
+[Nov  8 18:04:54] ERROR[1] loader.c: res_calendar declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: res_parking declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: cdr_csv declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: cdr_manager declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: cel_pgsql declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: cel_manager declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: app_followme declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: pbx_dundi declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: res_prometheus declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: app_amd declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: app_alarmreceiver declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: chan_unistim declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: pbx_ael declined to load.
+[Nov  8 18:04:54] ERROR[1] loader.c: app_queue declined to load.
+[Nov  8 18:05:12] NOTICE[166][C-00000001] app_voicemail.c: Unable to read password
+[Nov  8 18:11:02] NOTICE[33] res_pjsip_session.c:  2001: Call (UDP:192.168.1.22:64640) to extension '9999' rejected because extension not found in context 'ventas'.
+[Nov  9 11:37:21] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  9 11:37:21] NOTICE[1] loader.c: 339 modules will be loaded.
+[Nov  9 11:37:21] WARNING[1] res_odbc.c: Unable to load config file res_odbc.conf
+[Nov  9 11:37:21] ERROR[1] res_config_ldap.c: Cannot load configuration file: res_ldap.conf
+[Nov  9 11:37:21] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Nov  9 11:37:21] WARNING[1] res_config_pgsql.c: Unable to load config res_pgsql.conf
+[Nov  9 11:37:21] ERROR[1] res_config_sqlite3.c: Missing config file 'res_config_sqlite3.conf'
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'statsd.conf'
+[Nov  9 11:37:21] NOTICE[1] res_statsd.c: Could not load statsd config; using defaults
+[Nov  9 11:37:21] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_max_requests default
+[Nov  9 11:37:21] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_[state]_devstate defaults
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'cdr.conf'
+[Nov  9 11:37:21] NOTICE[1] cdr.c: Failed to process CDR configuration; using defaults
+[Nov  9 11:37:21] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'cel.conf'
+[Nov  9 11:37:21] NOTICE[1] cel.c: Failed to process CEL configuration; using defaults
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'features.conf'
+[Nov  9 11:37:21] NOTICE[1] features_config.c: Could not load features config; using defaults
+[Nov  9 11:37:21] WARNING[1] indications.c: Can't find indications config file indications.conf.
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'acl.conf'
+[Nov  9 11:37:21] NOTICE[1] manager.c: Unable to open AMI configuration manager.conf, or configuration is invalid.
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'udptl.conf'
+[Nov  9 11:37:21] NOTICE[1] udptl.c: Could not load udptl config; using defaults
+[Nov  9 11:37:21] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  9 11:37:21] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  9 11:37:21] ERROR[1] res_sorcery_config.c: Unable to load config file 'pjproject.conf'
+[Nov  9 11:37:21] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 11:37:21] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 11:37:21] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 11:37:21] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 11:37:21] ERROR[1] res_phoneprov.c: Unable to load config phoneprov.conf
+[Nov  9 11:37:21] ERROR[1] res_phoneprov.c: Unable to load provisioning profiles.
+[Nov  9 11:37:21] WARNING[1] res_stun_monitor.c: Unable to load config res_stun_monitor.conf
+[Nov  9 11:37:21] NOTICE[1] res_smdi.c: Unable to load config smdi.conf: SMDI disabled
+[Nov  9 11:37:21] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Nov  9 11:37:21] ERROR[1] res_sorcery_config.c: Unable to load config file 'aeap.conf'
+[Nov  9 11:37:21] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Nov  9 11:37:21] ERROR[1] res_sorcery_config.c: Unable to load config file 'websocket_client.conf'
+[Nov  9 11:37:21] ERROR[1] chan_iax2.c: Unable to load config iax.conf
+[Nov  9 11:37:21] NOTICE[1] chan_console.c: Unable to open configuration file console.conf!
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'hep.conf'
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'pjsip_notify.conf'
+[Nov  9 11:37:21] NOTICE[1] res_fax.c: Configuration file 'res_fax.conf' not found, using default options.
+[Nov  9 11:37:21] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 11:37:21] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 11:37:21] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 11:37:21] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'agents.conf'
+[Nov  9 11:37:21] ERROR[1] app_agent_pool.c: Unable to load config. Not loading module.
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'confbridge.conf'
+[Nov  9 11:37:21] ERROR[1] app_confbridge.c: Unable to load config. Not loading module.
+[Nov  9 11:37:21] ERROR[1] res_calendar.c: Unable to load config calendar.conf
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'res_parking.conf'
+[Nov  9 11:37:21] WARNING[1] cdr_csv.c: unable to load config: cdr.conf
+[Nov  9 11:37:21] WARNING[1] cdr_manager.c: Failed to load configuration file. Module not activated.
+[Nov  9 11:37:21] WARNING[1] cel_pgsql.c: Unable to load config for PostgreSQL CEL's: cel_pgsql.conf
+[Nov  9 11:37:21] ERROR[1] cel_custom.c: Unable to load cel_custom.conf. Not logging CEL to custom CSVs.
+[Nov  9 11:37:21] WARNING[1] cel_manager.c: Failed to load configuration file. CEL manager Module not activated.
+[Nov  9 11:37:21] WARNING[1] cel_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  9 11:37:21] WARNING[1] cdr_pgsql.c: Unable to load config for PostgreSQL CDR's: cdr_pgsql.conf
+[Nov  9 11:37:21] WARNING[1] cdr_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'res_http_media_cache.conf'
+[Nov  9 11:37:21] NOTICE[1] res_http_media_cache.c: Could not load res_http_media_cache config; using defaults
+[Nov  9 11:37:21] WARNING[1] app_followme.c: No follow me config file (followme.conf), so no follow me
+[Nov  9 11:37:21] WARNING[1] app_minivm.c: Failed to load configuration file. Module activated with default settings.
+[Nov  9 11:37:21] ERROR[1] pbx_dundi.c: Unable to load config dundi.conf
+[Nov  9 11:37:21] ERROR[1] res_clialiases.c: res_clialiases configuration file 'cli_aliases.conf' not found
+[Nov  9 11:37:21] ERROR[1] config_options.c: Unable to load config file 'prometheus.conf'
+[Nov  9 11:37:21] ERROR[1] app_amd.c: Configuration file amd.conf missing.
+[Nov  9 11:37:21] ERROR[1] chan_unistim.c: Unable to load config unistim.conf
+[Nov  9 11:37:21] NOTICE[1] pbx_ael.c: File /etc/asterisk/extensions.ael not found; AEL declining load
+[Nov  9 11:37:21] NOTICE[1] app_queue.c: No queuerules.conf file found, queues will not follow penalty rules
+[Nov  9 11:37:21] NOTICE[1] app_queue.c: No call queueing config file (queues.conf), so no call queues
+[Nov  9 11:37:21] WARNING[1] loader.c: Some non-required modules failed to load.
+[Nov  9 11:37:21] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Nov  9 11:37:21] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Nov  9 11:37:21] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Nov  9 11:37:21] ERROR[1] loader.c: Error loading module 'format_ogg_vorbis.so': libvorbisenc.so.2: cannot open shared object file: No such file or directory
+[Nov  9 11:37:21] ERROR[1] loader.c: res_odbc declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: Declined modules which depend on res_odbc: res_config_odbc, cel_odbc, cdr_adaptive_odbc, cdr_odbc, func_odbc
+[Nov  9 11:37:21] ERROR[1] loader.c: res_config_pgsql declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: res_phoneprov declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: Declined modules which depend on res_phoneprov: res_pjsip_phoneprov_provider
+[Nov  9 11:37:21] ERROR[1] loader.c: res_stun_monitor declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: chan_iax2 declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: chan_console declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: res_hep declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: Declined modules which depend on res_hep: res_hep_rtcp, res_hep_pjsip
+[Nov  9 11:37:21] ERROR[1] loader.c: res_pjsip_notify declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: app_agent_pool declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: app_confbridge declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: Declined modules which depend on app_confbridge: app_page
+[Nov  9 11:37:21] ERROR[1] loader.c: res_calendar declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: res_parking declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: cdr_csv declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: cdr_manager declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: cel_pgsql declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: cel_manager declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: app_followme declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: pbx_dundi declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: res_prometheus declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: app_amd declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: app_alarmreceiver declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: chan_unistim declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: pbx_ael declined to load.
+[Nov  9 11:37:21] ERROR[1] loader.c: app_queue declined to load.
+[Nov  9 11:40:51] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  9 11:43:55] NOTICE[497] res_pjsip_session.c:  2001: Call (UDP:192.168.1.22:58634) to extension '1001' rejected because extension not found in context 'ventas'.
+[Nov  9 11:45:07] NOTICE[497] res_pjsip_session.c:  1001: Call (UDP:192.168.1.22:58634) to extension '2001' rejected because extension not found in context 'interno'.
+[Nov  9 11:45:13] ERROR[497] res_pjsip.c: Endpoint '1002': Could not create dialog to invalid URI '1002'.  Is endpoint registered and reachable?
+[Nov  9 11:45:13] ERROR[497] chan_pjsip.c: Failed to create outgoing session to endpoint '1002'
+[Nov  9 11:45:13] NOTICE[807][C-00000003] app_dial.c: Unable to create channel of type 'PJSIP' (cause 3 - No route to destination)
+[Nov  9 11:56:07] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  9 16:11:27] NOTICE[497] res_pjsip/pjsip_distributor.c: Request 'REGISTER' from '<sip:1003@192.168.1.27>' failed for '192.168.1.22:58634' (callid: snRAoJ_qwTT2nKeI9OAu2g..) - Failed to authenticate
+[Nov  9 16:13:01] ERROR[20041] res_pjsip.c: Endpoint '1001': Could not create dialog to invalid URI '1001'.  Is endpoint registered and reachable?
+[Nov  9 16:13:01] ERROR[20041] chan_pjsip.c: Failed to create outgoing session to endpoint '1001'
+[Nov  9 16:13:01] NOTICE[20118][C-0000000b] app_dial.c: Unable to create channel of type 'PJSIP' (cause 3 - No route to destination)
+[Nov  9 16:48:48] WARNING[22708][C-0000000f] app_voicemail.c: Mailbox '1003@voicemailVentas' doesn't exist
+[Nov  9 16:49:05] NOTICE[22708][C-0000000f] app_voicemail.c: Unable to read password
+[Nov  9 16:49:08] WARNING[22745][C-00000010] app_voicemail.c: Mailbox '1003@voicemailVentas' doesn't exist
+[Nov  9 16:50:37] WARNING[22854][C-00000011] app_voicemail.c: Mailbox '1002@voicemailVentas' doesn't exist
+[Nov  9 16:50:41] WARNING[22854][C-00000011] app_voicemail.c: Couldn't read username
+[Nov  9 16:53:41] NOTICE[23077][C-00000012] app_voicemail.c: Unable to read password
+[Nov  9 16:54:54] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  9 16:54:54] NOTICE[1] loader.c: 339 modules will be loaded.
+[Nov  9 16:54:54] WARNING[1] res_odbc.c: Unable to load config file res_odbc.conf
+[Nov  9 16:54:54] ERROR[1] res_config_ldap.c: Cannot load configuration file: res_ldap.conf
+[Nov  9 16:54:54] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Nov  9 16:54:54] WARNING[1] res_config_pgsql.c: Unable to load config res_pgsql.conf
+[Nov  9 16:54:54] ERROR[1] res_config_sqlite3.c: Missing config file 'res_config_sqlite3.conf'
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'statsd.conf'
+[Nov  9 16:54:54] NOTICE[1] res_statsd.c: Could not load statsd config; using defaults
+[Nov  9 16:54:54] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_max_requests default
+[Nov  9 16:54:54] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_[state]_devstate defaults
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'cdr.conf'
+[Nov  9 16:54:54] NOTICE[1] cdr.c: Failed to process CDR configuration; using defaults
+[Nov  9 16:54:54] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'cel.conf'
+[Nov  9 16:54:54] NOTICE[1] cel.c: Failed to process CEL configuration; using defaults
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'features.conf'
+[Nov  9 16:54:54] NOTICE[1] features_config.c: Could not load features config; using defaults
+[Nov  9 16:54:54] WARNING[1] indications.c: Can't find indications config file indications.conf.
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'acl.conf'
+[Nov  9 16:54:54] NOTICE[1] manager.c: Unable to open AMI configuration manager.conf, or configuration is invalid.
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'udptl.conf'
+[Nov  9 16:54:54] NOTICE[1] udptl.c: Could not load udptl config; using defaults
+[Nov  9 16:54:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  9 16:54:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  9 16:54:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'pjproject.conf'
+[Nov  9 16:54:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 16:54:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 16:54:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 16:54:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 16:54:54] ERROR[1] res_phoneprov.c: Unable to load config phoneprov.conf
+[Nov  9 16:54:54] ERROR[1] res_phoneprov.c: Unable to load provisioning profiles.
+[Nov  9 16:54:54] WARNING[1] res_stun_monitor.c: Unable to load config res_stun_monitor.conf
+[Nov  9 16:54:54] NOTICE[1] res_smdi.c: Unable to load config smdi.conf: SMDI disabled
+[Nov  9 16:54:54] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Nov  9 16:54:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'aeap.conf'
+[Nov  9 16:54:54] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Nov  9 16:54:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'websocket_client.conf'
+[Nov  9 16:54:54] ERROR[1] chan_iax2.c: Unable to load config iax.conf
+[Nov  9 16:54:54] NOTICE[1] chan_console.c: Unable to open configuration file console.conf!
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'hep.conf'
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'pjsip_notify.conf'
+[Nov  9 16:54:54] NOTICE[1] res_fax.c: Configuration file 'res_fax.conf' not found, using default options.
+[Nov  9 16:54:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 16:54:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 16:54:54] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 16:54:54] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'agents.conf'
+[Nov  9 16:54:54] ERROR[1] app_agent_pool.c: Unable to load config. Not loading module.
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'confbridge.conf'
+[Nov  9 16:54:54] ERROR[1] app_confbridge.c: Unable to load config. Not loading module.
+[Nov  9 16:54:54] ERROR[1] res_calendar.c: Unable to load config calendar.conf
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'res_parking.conf'
+[Nov  9 16:54:54] WARNING[1] cdr_csv.c: unable to load config: cdr.conf
+[Nov  9 16:54:54] WARNING[1] cdr_manager.c: Failed to load configuration file. Module not activated.
+[Nov  9 16:54:54] WARNING[1] cel_pgsql.c: Unable to load config for PostgreSQL CEL's: cel_pgsql.conf
+[Nov  9 16:54:54] ERROR[1] cel_custom.c: Unable to load cel_custom.conf. Not logging CEL to custom CSVs.
+[Nov  9 16:54:54] WARNING[1] cel_manager.c: Failed to load configuration file. CEL manager Module not activated.
+[Nov  9 16:54:54] WARNING[1] cel_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  9 16:54:54] WARNING[1] cdr_pgsql.c: Unable to load config for PostgreSQL CDR's: cdr_pgsql.conf
+[Nov  9 16:54:54] WARNING[1] cdr_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'res_http_media_cache.conf'
+[Nov  9 16:54:54] NOTICE[1] res_http_media_cache.c: Could not load res_http_media_cache config; using defaults
+[Nov  9 16:54:54] WARNING[1] app_followme.c: No follow me config file (followme.conf), so no follow me
+[Nov  9 16:54:54] WARNING[1] app_minivm.c: Failed to load configuration file. Module activated with default settings.
+[Nov  9 16:54:54] ERROR[1] pbx_dundi.c: Unable to load config dundi.conf
+[Nov  9 16:54:54] ERROR[1] res_clialiases.c: res_clialiases configuration file 'cli_aliases.conf' not found
+[Nov  9 16:54:54] ERROR[1] config_options.c: Unable to load config file 'prometheus.conf'
+[Nov  9 16:54:54] ERROR[1] app_amd.c: Configuration file amd.conf missing.
+[Nov  9 16:54:54] ERROR[1] chan_unistim.c: Unable to load config unistim.conf
+[Nov  9 16:54:54] NOTICE[1] pbx_ael.c: File /etc/asterisk/extensions.ael not found; AEL declining load
+[Nov  9 16:54:54] NOTICE[1] app_queue.c: No queuerules.conf file found, queues will not follow penalty rules
+[Nov  9 16:54:54] NOTICE[1] app_queue.c: No call queueing config file (queues.conf), so no call queues
+[Nov  9 16:54:54] WARNING[1] loader.c: Some non-required modules failed to load.
+[Nov  9 16:54:54] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Nov  9 16:54:54] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Nov  9 16:54:54] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Nov  9 16:54:54] ERROR[1] loader.c: Error loading module 'format_ogg_vorbis.so': libvorbisenc.so.2: cannot open shared object file: No such file or directory
+[Nov  9 16:54:54] ERROR[1] loader.c: res_odbc declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: Declined modules which depend on res_odbc: res_config_odbc, cel_odbc, cdr_adaptive_odbc, cdr_odbc, func_odbc
+[Nov  9 16:54:54] ERROR[1] loader.c: res_config_pgsql declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: res_phoneprov declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: Declined modules which depend on res_phoneprov: res_pjsip_phoneprov_provider
+[Nov  9 16:54:54] ERROR[1] loader.c: res_stun_monitor declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: chan_iax2 declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: chan_console declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: res_hep declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: Declined modules which depend on res_hep: res_hep_rtcp, res_hep_pjsip
+[Nov  9 16:54:54] ERROR[1] loader.c: res_pjsip_notify declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: app_agent_pool declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: app_confbridge declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: Declined modules which depend on app_confbridge: app_page
+[Nov  9 16:54:54] ERROR[1] loader.c: res_calendar declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: res_parking declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: cdr_csv declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: cdr_manager declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: cel_pgsql declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: cel_manager declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: app_followme declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: pbx_dundi declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: res_prometheus declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: app_amd declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: app_alarmreceiver declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: chan_unistim declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: pbx_ael declined to load.
+[Nov  9 16:54:54] ERROR[1] loader.c: app_queue declined to load.
+[Nov  9 16:55:28] NOTICE[275][C-00000001] app_voicemail.c: Unable to read password
+[Nov  9 20:05:14] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov  9 20:05:14] NOTICE[1] loader.c: 339 modules will be loaded.
+[Nov  9 20:05:14] WARNING[1] res_odbc.c: Unable to load config file res_odbc.conf
+[Nov  9 20:05:14] ERROR[1] res_config_ldap.c: Cannot load configuration file: res_ldap.conf
+[Nov  9 20:05:14] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Nov  9 20:05:14] WARNING[1] res_config_pgsql.c: Unable to load config res_pgsql.conf
+[Nov  9 20:05:14] ERROR[1] res_config_sqlite3.c: Missing config file 'res_config_sqlite3.conf'
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'statsd.conf'
+[Nov  9 20:05:14] NOTICE[1] res_statsd.c: Could not load statsd config; using defaults
+[Nov  9 20:05:14] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_max_requests default
+[Nov  9 20:05:14] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_[state]_devstate defaults
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'cdr.conf'
+[Nov  9 20:05:14] NOTICE[1] cdr.c: Failed to process CDR configuration; using defaults
+[Nov  9 20:05:14] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'cel.conf'
+[Nov  9 20:05:14] NOTICE[1] cel.c: Failed to process CEL configuration; using defaults
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'features.conf'
+[Nov  9 20:05:14] NOTICE[1] features_config.c: Could not load features config; using defaults
+[Nov  9 20:05:14] WARNING[1] indications.c: Can't find indications config file indications.conf.
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'acl.conf'
+[Nov  9 20:05:14] NOTICE[1] manager.c: Unable to open AMI configuration manager.conf, or configuration is invalid.
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'udptl.conf'
+[Nov  9 20:05:14] NOTICE[1] udptl.c: Could not load udptl config; using defaults
+[Nov  9 20:05:14] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  9 20:05:14] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov  9 20:05:14] ERROR[1] res_sorcery_config.c: Unable to load config file 'pjproject.conf'
+[Nov  9 20:05:14] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 20:05:14] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 20:05:14] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 20:05:14] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 20:05:14] ERROR[1] res_phoneprov.c: Unable to load config phoneprov.conf
+[Nov  9 20:05:14] ERROR[1] res_phoneprov.c: Unable to load provisioning profiles.
+[Nov  9 20:05:14] WARNING[1] res_stun_monitor.c: Unable to load config res_stun_monitor.conf
+[Nov  9 20:05:14] NOTICE[1] res_smdi.c: Unable to load config smdi.conf: SMDI disabled
+[Nov  9 20:05:14] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Nov  9 20:05:14] ERROR[1] res_sorcery_config.c: Unable to load config file 'aeap.conf'
+[Nov  9 20:05:14] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Nov  9 20:05:14] ERROR[1] res_sorcery_config.c: Unable to load config file 'websocket_client.conf'
+[Nov  9 20:05:14] ERROR[1] chan_iax2.c: Unable to load config iax.conf
+[Nov  9 20:05:14] NOTICE[1] chan_console.c: Unable to open configuration file console.conf!
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'hep.conf'
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'pjsip_notify.conf'
+[Nov  9 20:05:14] NOTICE[1] res_fax.c: Configuration file 'res_fax.conf' not found, using default options.
+[Nov  9 20:05:14] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 20:05:14] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 20:05:14] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov  9 20:05:14] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'agents.conf'
+[Nov  9 20:05:14] ERROR[1] app_agent_pool.c: Unable to load config. Not loading module.
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'confbridge.conf'
+[Nov  9 20:05:14] ERROR[1] app_confbridge.c: Unable to load config. Not loading module.
+[Nov  9 20:05:14] ERROR[1] res_calendar.c: Unable to load config calendar.conf
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'res_parking.conf'
+[Nov  9 20:05:14] WARNING[1] cdr_csv.c: unable to load config: cdr.conf
+[Nov  9 20:05:14] WARNING[1] cdr_manager.c: Failed to load configuration file. Module not activated.
+[Nov  9 20:05:14] WARNING[1] cel_pgsql.c: Unable to load config for PostgreSQL CEL's: cel_pgsql.conf
+[Nov  9 20:05:14] ERROR[1] cel_custom.c: Unable to load cel_custom.conf. Not logging CEL to custom CSVs.
+[Nov  9 20:05:14] WARNING[1] cel_manager.c: Failed to load configuration file. CEL manager Module not activated.
+[Nov  9 20:05:14] WARNING[1] cel_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  9 20:05:14] WARNING[1] cdr_pgsql.c: Unable to load config for PostgreSQL CDR's: cdr_pgsql.conf
+[Nov  9 20:05:14] WARNING[1] cdr_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'res_http_media_cache.conf'
+[Nov  9 20:05:14] NOTICE[1] res_http_media_cache.c: Could not load res_http_media_cache config; using defaults
+[Nov  9 20:05:14] WARNING[1] app_followme.c: No follow me config file (followme.conf), so no follow me
+[Nov  9 20:05:14] WARNING[1] app_minivm.c: Failed to load configuration file. Module activated with default settings.
+[Nov  9 20:05:14] ERROR[1] pbx_dundi.c: Unable to load config dundi.conf
+[Nov  9 20:05:14] ERROR[1] res_clialiases.c: res_clialiases configuration file 'cli_aliases.conf' not found
+[Nov  9 20:05:14] ERROR[1] config_options.c: Unable to load config file 'prometheus.conf'
+[Nov  9 20:05:14] ERROR[1] app_amd.c: Configuration file amd.conf missing.
+[Nov  9 20:05:14] ERROR[1] chan_unistim.c: Unable to load config unistim.conf
+[Nov  9 20:05:14] NOTICE[1] pbx_ael.c: File /etc/asterisk/extensions.ael not found; AEL declining load
+[Nov  9 20:05:14] NOTICE[1] app_queue.c: No queuerules.conf file found, queues will not follow penalty rules
+[Nov  9 20:05:14] NOTICE[1] app_queue.c: No call queueing config file (queues.conf), so no call queues
+[Nov  9 20:05:14] WARNING[1] loader.c: Some non-required modules failed to load.
+[Nov  9 20:05:14] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Nov  9 20:05:14] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Nov  9 20:05:14] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Nov  9 20:05:14] ERROR[1] loader.c: Error loading module 'format_ogg_vorbis.so': libvorbisenc.so.2: cannot open shared object file: No such file or directory
+[Nov  9 20:05:14] ERROR[1] loader.c: res_odbc declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: Declined modules which depend on res_odbc: res_config_odbc, cel_odbc, cdr_adaptive_odbc, cdr_odbc, func_odbc
+[Nov  9 20:05:14] ERROR[1] loader.c: res_config_pgsql declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: res_phoneprov declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: Declined modules which depend on res_phoneprov: res_pjsip_phoneprov_provider
+[Nov  9 20:05:14] ERROR[1] loader.c: res_stun_monitor declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: chan_iax2 declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: chan_console declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: res_hep declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: Declined modules which depend on res_hep: res_hep_rtcp, res_hep_pjsip
+[Nov  9 20:05:14] ERROR[1] loader.c: res_pjsip_notify declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: app_agent_pool declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: app_confbridge declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: Declined modules which depend on app_confbridge: app_page
+[Nov  9 20:05:14] ERROR[1] loader.c: res_calendar declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: res_parking declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: cdr_csv declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: cdr_manager declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: cel_pgsql declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: cel_manager declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: app_followme declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: pbx_dundi declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: res_prometheus declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: app_amd declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: app_alarmreceiver declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: chan_unistim declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: pbx_ael declined to load.
+[Nov  9 20:05:14] ERROR[1] loader.c: app_queue declined to load.
+[Nov  9 20:10:06] ERROR[33] res_pjsip.c: Endpoint '1002': Could not create dialog to invalid URI '1002'.  Is endpoint registered and reachable?
+[Nov  9 20:10:06] ERROR[33] chan_pjsip.c: Failed to create outgoing session to endpoint '1002'
+[Nov  9 20:10:06] NOTICE[578][C-00000002] app_dial.c: Unable to create channel of type 'PJSIP' (cause 3 - No route to destination)
+[Nov  9 20:10:14] ERROR[33] res_pjsip.c: Endpoint '1003': Could not create dialog to invalid URI '1003'.  Is endpoint registered and reachable?
+[Nov  9 20:10:14] ERROR[33] chan_pjsip.c: Failed to create outgoing session to endpoint '1003'
+[Nov  9 20:10:14] NOTICE[580][C-00000003] app_dial.c: Unable to create channel of type 'PJSIP' (cause 3 - No route to destination)
+[Nov  9 20:13:16] WARNING[33] res_pjsip_registrar.c: Registration attempt from endpoint '1004' (10.244.126.165:53893) to AOR '1004' will exceed max contacts of 1
+[Nov 10 05:42:58] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov 10 05:42:58] NOTICE[1] loader.c: 339 modules will be loaded.
+[Nov 10 05:42:58] WARNING[1] res_odbc.c: Unable to load config file res_odbc.conf
+[Nov 10 05:42:58] ERROR[1] res_config_ldap.c: Cannot load configuration file: res_ldap.conf
+[Nov 10 05:42:58] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Nov 10 05:42:58] WARNING[1] res_config_pgsql.c: Unable to load config res_pgsql.conf
+[Nov 10 05:42:58] ERROR[1] res_config_sqlite3.c: Missing config file 'res_config_sqlite3.conf'
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'statsd.conf'
+[Nov 10 05:42:58] NOTICE[1] res_statsd.c: Could not load statsd config; using defaults
+[Nov 10 05:42:58] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_max_requests default
+[Nov 10 05:42:58] WARNING[1] ccss.c: Could not find valid ccss.conf file. Using cc_[state]_devstate defaults
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'cdr.conf'
+[Nov 10 05:42:58] NOTICE[1] cdr.c: Failed to process CDR configuration; using defaults
+[Nov 10 05:42:58] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'cel.conf'
+[Nov 10 05:42:58] NOTICE[1] cel.c: Failed to process CEL configuration; using defaults
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'features.conf'
+[Nov 10 05:42:58] NOTICE[1] features_config.c: Could not load features config; using defaults
+[Nov 10 05:42:58] WARNING[1] indications.c: Can't find indications config file indications.conf.
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'acl.conf'
+[Nov 10 05:42:58] NOTICE[1] manager.c: Unable to open AMI configuration manager.conf, or configuration is invalid.
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'udptl.conf'
+[Nov 10 05:42:58] NOTICE[1] udptl.c: Could not load udptl config; using defaults
+[Nov 10 05:42:58] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov 10 05:42:58] ERROR[1] res_sorcery_config.c: Unable to load config file 'geolocation.conf'
+[Nov 10 05:42:58] ERROR[1] res_sorcery_config.c: Unable to load config file 'pjproject.conf'
+[Nov 10 05:42:58] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov 10 05:42:58] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov 10 05:42:58] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov 10 05:42:58] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov 10 05:42:58] ERROR[1] res_phoneprov.c: Unable to load config phoneprov.conf
+[Nov 10 05:42:58] ERROR[1] res_phoneprov.c: Unable to load provisioning profiles.
+[Nov 10 05:42:58] WARNING[1] res_stun_monitor.c: Unable to load config res_stun_monitor.conf
+[Nov 10 05:42:58] NOTICE[1] res_smdi.c: Unable to load config smdi.conf: SMDI disabled
+[Nov 10 05:42:58] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Nov 10 05:42:58] ERROR[1] res_sorcery_config.c: Unable to load config file 'aeap.conf'
+[Nov 10 05:42:58] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Nov 10 05:42:58] ERROR[1] res_sorcery_config.c: Unable to load config file 'websocket_client.conf'
+[Nov 10 05:42:58] ERROR[1] chan_iax2.c: Unable to load config iax.conf
+[Nov 10 05:42:58] NOTICE[1] chan_console.c: Unable to open configuration file console.conf!
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'hep.conf'
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'pjsip_notify.conf'
+[Nov 10 05:42:58] NOTICE[1] res_fax.c: Configuration file 'res_fax.conf' not found, using default options.
+[Nov 10 05:42:58] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov 10 05:42:58] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov 10 05:42:58] ERROR[1] res_sorcery_config.c: Unable to load config file 'ari.conf'
+[Nov 10 05:42:58] ERROR[1] res_pjsip_config_wizard.c: Unable to load config file 'pjsip_wizard.conf'
+[Nov 10 05:42:58] ERROR[1] config_options.c: Unable to load config file 'agents.conf'
+[Nov 10 05:42:58] ERROR[1] app_agent_pool.c: Unable to load config. Not loading module.
+[Nov 10 05:42:59] ERROR[1] config_options.c: Unable to load config file 'confbridge.conf'
+[Nov 10 05:42:59] ERROR[1] app_confbridge.c: Unable to load config. Not loading module.
+[Nov 10 05:42:59] ERROR[1] res_calendar.c: Unable to load config calendar.conf
+[Nov 10 05:42:59] ERROR[1] config_options.c: Unable to load config file 'res_parking.conf'
+[Nov 10 05:42:59] WARNING[1] cdr_csv.c: unable to load config: cdr.conf
+[Nov 10 05:42:59] WARNING[1] cdr_manager.c: Failed to load configuration file. Module not activated.
+[Nov 10 05:42:59] WARNING[1] cel_pgsql.c: Unable to load config for PostgreSQL CEL's: cel_pgsql.conf
+[Nov 10 05:42:59] ERROR[1] cel_custom.c: Unable to load cel_custom.conf. Not logging CEL to custom CSVs.
+[Nov 10 05:42:59] WARNING[1] cel_manager.c: Failed to load configuration file. CEL manager Module not activated.
+[Nov 10 05:42:59] WARNING[1] cel_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov 10 05:42:59] WARNING[1] cdr_pgsql.c: Unable to load config for PostgreSQL CDR's: cdr_pgsql.conf
+[Nov 10 05:42:59] WARNING[1] cdr_sqlite3_custom.c: Failed to load configuration file. Module not activated.
+[Nov 10 05:42:59] ERROR[1] config_options.c: Unable to load config file 'res_http_media_cache.conf'
+[Nov 10 05:42:59] NOTICE[1] res_http_media_cache.c: Could not load res_http_media_cache config; using defaults
+[Nov 10 05:42:59] WARNING[1] app_followme.c: No follow me config file (followme.conf), so no follow me
+[Nov 10 05:42:59] WARNING[1] app_minivm.c: Failed to load configuration file. Module activated with default settings.
+[Nov 10 05:42:59] ERROR[1] pbx_dundi.c: Unable to load config dundi.conf
+[Nov 10 05:42:59] ERROR[1] res_clialiases.c: res_clialiases configuration file 'cli_aliases.conf' not found
+[Nov 10 05:42:59] ERROR[1] config_options.c: Unable to load config file 'prometheus.conf'
+[Nov 10 05:42:59] ERROR[1] app_amd.c: Configuration file amd.conf missing.
+[Nov 10 05:42:59] ERROR[1] chan_unistim.c: Unable to load config unistim.conf
+[Nov 10 05:42:59] NOTICE[1] pbx_ael.c: File /etc/asterisk/extensions.ael not found; AEL declining load
+[Nov 10 05:42:59] NOTICE[1] app_queue.c: No queuerules.conf file found, queues will not follow penalty rules
+[Nov 10 05:42:59] NOTICE[1] app_queue.c: No call queueing config file (queues.conf), so no call queues
+[Nov 10 05:42:59] WARNING[1] loader.c: Some non-required modules failed to load.
+[Nov 10 05:42:59] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Nov 10 05:42:59] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Nov 10 05:42:59] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Nov 10 05:42:59] ERROR[1] loader.c: Error loading module 'format_ogg_vorbis.so': libvorbisenc.so.2: cannot open shared object file: No such file or directory
+[Nov 10 05:42:59] ERROR[1] loader.c: res_odbc declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: Declined modules which depend on res_odbc: res_config_odbc, cel_odbc, cdr_adaptive_odbc, cdr_odbc, func_odbc
+[Nov 10 05:42:59] ERROR[1] loader.c: res_config_pgsql declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: res_phoneprov declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: Declined modules which depend on res_phoneprov: res_pjsip_phoneprov_provider
+[Nov 10 05:42:59] ERROR[1] loader.c: res_stun_monitor declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: chan_iax2 declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: chan_console declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: res_hep declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: Declined modules which depend on res_hep: res_hep_rtcp, res_hep_pjsip
+[Nov 10 05:42:59] ERROR[1] loader.c: res_pjsip_notify declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: app_agent_pool declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: app_confbridge declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: Declined modules which depend on app_confbridge: app_page
+[Nov 10 05:42:59] ERROR[1] loader.c: res_calendar declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: res_parking declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: cdr_csv declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: cdr_manager declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: cel_pgsql declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: cel_manager declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: app_followme declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: pbx_dundi declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: res_prometheus declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: app_amd declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: app_alarmreceiver declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: chan_unistim declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: pbx_ael declined to load.
+[Nov 10 05:42:59] ERROR[1] loader.c: app_queue declined to load.
+[Nov 10 05:43:24] ERROR[33] res_pjsip.c: Endpoint '1002': Could not create dialog to invalid URI '1002'.  Is endpoint registered and reachable?
+[Nov 10 05:43:24] ERROR[33] chan_pjsip.c: Failed to create outgoing session to endpoint '1002'
+[Nov 10 05:43:24] NOTICE[239][C-00000001] app_dial.c: Unable to create channel of type 'PJSIP' (cause 3 - No route to destination)
+[Nov 10 05:43:34] ERROR[33] res_pjsip.c: Endpoint '1003': Could not create dialog to invalid URI '1003'.  Is endpoint registered and reachable?
+[Nov 10 05:43:34] ERROR[33] chan_pjsip.c: Failed to create outgoing session to endpoint '1003'
+[Nov 10 05:43:34] NOTICE[277][C-00000002] app_dial.c: Unable to create channel of type 'PJSIP' (cause 3 - No route to destination)
+[Nov 10 05:45:23] WARNING[352][C-00000003] file.c: File /var/spool/asterisk/voicemail/voicemail/1001/INBOX/msg0000.gsm detected to have zero size.
+[Nov 10 05:45:46] WARNING[352][C-00000003] file.c: File /var/spool/asterisk/voicemail/voicemail/1001/INBOX/msg0000.gsm detected to have zero size.
+[Nov 10 05:46:06] ERROR[33] res_pjsip.c: Endpoint '1002': Could not create dialog to invalid URI '1002'.  Is endpoint registered and reachable?
+[Nov 10 05:46:06] ERROR[33] chan_pjsip.c: Failed to create outgoing session to endpoint '1002'
+[Nov 10 05:46:06] NOTICE[462][C-00000004] app_dial.c: Unable to create channel of type 'PJSIP' (cause 3 - No route to destination)
+[Nov 10 05:56:27] NOTICE[582] res_pjsip_session.c:  1001: Call (UDP:10.244.59.248:36018) to extension '2001' rejected because extension not found in context 'interno'.
+[Nov 10 06:20:57] Asterisk 22.6.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2025-10-22 08:05:46 UTC
+[Nov 10 06:25:08] WARNING[2682] res_pjsip_registrar.c: Registration attempt from endpoint '1003' (10.244.106.125:52118) to AOR '1003' will exceed max contacts of 1
+[Nov 10 06:25:17] WARNING[2682] res_pjsip_registrar.c: Registration attempt from endpoint '1003' (10.244.106.125:52118) to AOR '1003' will exceed max contacts of 1
+[Nov 10 06:25:33] WARNING[2682] res_pjsip_registrar.c: Registration attempt from endpoint '1003' (10.244.106.125:52118) to AOR '1003' will exceed max contacts of 1
